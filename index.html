@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,14 +10,14 @@
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#fff;color:#0a0f1a;overflow:hidden}
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:10}
 .popup-container{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;z-index:20}
-.popup{position:absolute;background:#fff;border-radius:8px;padding:24px;margin:0 0px;max-width:420px;width:calc(100% - 0px);pointer-events:auto;animation:popupIn .4s ease}
+.popup{position:absolute;background:#fff;border-radius:8px;padding:24px;margin:0 0px;max-width:420px;width:calc(100% - 32px);pointer-events:auto;animation:popupIn .4s ease}
 .popup h1{font-size:20px;font-weight:700;margin-bottom:12px}
 .popup p{font-size:15px;line-height:1.6;margin-bottom:22px}
 .popup .actions{display:flex;align-items:center;justify-content:flex-end;gap:10px}
-.popup button{background:transparent;border:none;font-size:14px;font-weight:0;letter-spacing:.0px;color:#0a0f1a;cursor:pointer;transition:color .2s}
+.popup button{background:transparent;border:none;font-size:14px;font-weight:600;letter-spacing:.0px;color:#0a0f1a;cursor:pointer;transition:color .2s}
 .popup button:hover{color:#6b7280}
 .popup button.continue:hover{color:#1d4ed8}
-@keyframes popupIn{from{opacity:0;transform:translateY(0px) scale(.0)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes popupIn{from{opacity:0;transform:translateY(0px) scale(.9)}to{opacity:1;transform:translateY(0) scale(1)}}
 </style>
 </head>
 <body>
@@ -134,6 +135,7 @@ function continueAction() {
 
   // One popup, then redirect
   createPopup();
- </script>
+})();
+</script>
 </body>
 </html>
